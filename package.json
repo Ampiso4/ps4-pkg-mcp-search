@@ -1,0 +1,26 @@
+{
+  "name": "ps4-pkg-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server to browse and download PS4 PKG files from superpsx.com",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "ps4-pkg-mcp-server": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "mcp",
+    "ps4",
+    "pkg",
+    "playstation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "cheerio": "^1.0.0"
+  }
+}
